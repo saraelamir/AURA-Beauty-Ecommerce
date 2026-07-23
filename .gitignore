@@ -1,0 +1,23 @@
+# ── Editor / IDE (at repo root, e.g. workspace-level .vscode) ──
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# ── OS files ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs (in case any tool writes them at root) ──
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Env files at root (backend/frontend already ignore their own) ──
+.env
+.env.*
+!.env.example
+
+# ── Dependency folders (safety net if ever installed at root) ──
+node_modules/
